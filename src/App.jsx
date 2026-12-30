@@ -13,9 +13,6 @@ function App() {
       <p className="text-slate-600">
         배화여자대학교
       </p>
-      className="rounded-lg bg-sky-700 px-5 py-2.5 font-medium text-white hover:bg-sky-800"
-      
-       
     </main>
   )
 }
