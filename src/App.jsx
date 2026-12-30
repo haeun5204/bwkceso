@@ -10,13 +10,12 @@ function App() {
       <p className="text-center text-slate-600">
         <code className="font-mono">src/App.jsx</code> 파일을 수정해 시작하세요.
       </p>
-      <button
-        type="button"
-        onClick={() => setCount((c) => c + 1)}
-        className="rounded-lg bg-sky-700 px-5 py-2.5 font-medium text-white hover:bg-sky-800"
-      >
-        클릭 횟수: {count}
-      </button>
+      <p className="text-slate-600">
+        배화여자대학교
+      </p>
+      className="rounded-lg bg-sky-700 px-5 py-2.5 font-medium text-white hover:bg-sky-800"
+      
+       
     </main>
   )
 }
